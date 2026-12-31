@@ -22,11 +22,15 @@ Once the kit is released, download it and give it to an AI that has a workspace 
 
 Let the AI handle the setup where the necessary software and permissions are available. Merely attaching a ZIP to a chat without a suitable execution environment is not enough.
 
-The intended integration is MCP for MUSE and scripts for GPT and Gemini. The local prototype has been tested, but compatibility with individual AI environments depends on their available tools and permissions.
+The intended integration is MCP for MUSE and scripts for GPT and Gemini. The kit includes an [AI operator guide](AGENT-GUIDE.md) so the AI can handle setup, testing and operation.
+
+### Can I use it on my phone?
+
+The developer reports that paid users with access to a supported AI work environment can use Vault from a smartphone, and that free MUSE users can use a compatible execution environment or MCP connection. File execution, persistent storage and the appropriate permissions are required. The Linux binary does not need to run natively on the phone. Compatibility with every plan or individual app has not been independently verified.
 
 ### Development status
 
-The 6N retrieval prototype can search, rank and read existing records. The existing Vault supports registration; integration of that write interface into this distributable kit is in preparation. **No software package has been released in this repository yet.** The retrieval-only kit alone cannot register, update or delete records.
+Kit 0.4 implements 6N search, ranking, reading and registration into a new dedicated database. CLI and MCP registration, readback and rejection tests passed on isolated fictional data. Existing Vault 0.5 and demo databases are read-only from this kit. There is no automatic migration, synchronization, overwrite or deletion. **No software package has been released in this repository yet.**
 
 Vault stores records separately from the model's learned weights. Its 6N ranking uses ternary comparisons, term proximity and recording dates to help an AI locate relevant evidence, not to decide whether it is true. Explicit user instructions control recording; automatic capture is not the intended workflow. Personal databases, records and credentials will not be distributed.
 
@@ -52,11 +56,15 @@ Related research: [TRIA and the Vault/Harness precursor research](https://github
 
 必要な環境と権限が揃っていれば、設定はAIに任せて構いません。実行環境のない通常のチャットにZIPを添付するだけでは導入できません。
 
-MUSEではMCP、GPT・Geminiではスクリプトを使う構成を想定しています。ローカル試作の動作は確認済みですが、各AI環境での利用可否は実行機能や接続権限に依存します。
+MUSEではMCP、GPT・Geminiではスクリプトを使う構成を想定しています。キットには[AI向け取扱説明書](AGENT-GUIDE.md)を同梱し、導入・検証・運用をAIに任せられるようにしています。
+
+### スマホでも使える？
+
+開発者の運用経験では、対応するAIの作業環境を利用できる有料ユーザーならスマホからも使用でき、MUSEでは無料ユーザーでも対応する実行環境やMCP接続があれば利用できます。ファイル実行、永続保存、接続権限が必要です。スマホ本体でLinuxバイナリを直接動かすという意味ではありません。各サービス・プランすべてでの動作は独立検証していません。
 
 ### 開発状況
 
-6Nによる検索・順位付け・本文読み出しは試作で動作確認済みです。既存の実用Vaultには登録機能があり、今回の配布用キットへの統合は準備中です。**このリポジトリには、まだ実装・配布ZIPを掲載していません。** 読み取り専用キット単独では登録・更新・削除できません。
+Kit 0.4では6N検索・順位付け・本文読み出しに加え、新規専用DBへの登録機能を実装しました。CLIとMCPで、架空データの登録・読み戻し・不正条件の拒否を隔離試験で確認済みです。既存Vault 0.5と同梱デモDBは本キットでは読み出し専用です。自動移行・同期・上書き・削除はできません。**このリポジトリには、まだ実装・配布ZIPを掲載していません。**
 
 記録はAIの学習済み重みとは別に保存します。6Nは三値比較、語の近さ、記録日を利用して関連情報の候補を探す仕組みで、真偽を決めるものではありません。利用者が明示した内容を記録する運用を目指しており、個人のDB・記録・認証情報は配布しません。
 
