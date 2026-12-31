@@ -1,0 +1,9 @@
+*.sqlite*
+*.db
+*.db-*
+!examples/demo.sqlite3
+.env
+.env.*
+node_modules/
+__pycache__/
+rust/test6n

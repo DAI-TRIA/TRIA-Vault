@@ -2,6 +2,10 @@
 
 [English](#english) | [日本語](#日本語)
 
+**[Download Kit 0.4 / 配布ZIPをダウンロード](https://github.com/DAI-TRIA/TRIA-Vault/raw/refs/heads/main/dist/TRIA-Vault-6N-Kit-0.4.zip)** · [SHA-256](https://github.com/DAI-TRIA/TRIA-Vault/blob/main/dist/SHA256SUMS)
+
+Linux x86_64 · Rust CLI · MCP (Node.js 24) · [日本語の使い方](README.ja.md) · [English guide](README.en.md) · [AI guide](AGENT-GUIDE.md)
+
 ## English
 
 **An external memory for your AI, controlled by you.**
@@ -16,7 +20,7 @@ You choose what to save. The AI organizes the records and, in later sessions, se
 
 ### How to get started
 
-Once the kit is released, download it and give it to an AI that has a workspace with file and program execution access. Ask:
+Download the ZIP above and give it to an AI that has a workspace with file and program execution access. Ask:
 
 > Read the README and set up TRIA Vault. Test the included demo first. Do not change my existing records.
 
@@ -30,7 +34,7 @@ The developer reports that paid users with access to a supported AI work environ
 
 ### Development status
 
-Kit 0.4 implements 6N search, ranking, reading and registration into a new dedicated database. CLI and MCP registration, readback and rejection tests passed on isolated fictional data. Existing Vault 0.5 and demo databases are read-only from this kit. There is no automatic migration, synchronization, overwrite or deletion. **No software package has been released in this repository yet.**
+Kit 0.4 implements 6N search, ranking, reading and registration into a new dedicated database. CLI and MCP registration, readback and rejection tests passed on isolated fictional data. Existing Vault 0.5 and demo databases are read-only from this kit. There is no automatic migration, synchronization, overwrite or deletion.
 
 Vault stores records separately from the model's learned weights. Its 6N ranking uses ternary comparisons, term proximity and recording dates to help an AI locate relevant evidence, not to decide whether it is true. Explicit user instructions control recording; automatic capture is not the intended workflow. Personal databases, records and credentials will not be distributed.
 
@@ -50,7 +54,7 @@ Related research: [TRIA and the Vault/Harness precursor research](https://github
 
 ### 導入方法
 
-キットの配布が始まったら、ダウンロードしてファイルを扱い、プログラムを実行できるAIに渡してください。
+上の配布ZIPをダウンロードし、ファイルを扱い、プログラムを実行できるAIに渡してください。
 
 > READMEを読んでTRIA Vaultを導入して。まずデモで確認して。既存の私の記録は変更しないで。
 
@@ -64,7 +68,7 @@ MUSEではMCP、GPT・Geminiではスクリプトを使う構成を想定して�
 
 ### 開発状況
 
-Kit 0.4では6N検索・順位付け・本文読み出しに加え、新規専用DBへの登録機能を実装しました。CLIとMCPで、架空データの登録・読み戻し・不正条件の拒否を隔離試験で確認済みです。既存Vault 0.5と同梱デモDBは本キットでは読み出し専用です。自動移行・同期・上書き・削除はできません。**このリポジトリには、まだ実装・配布ZIPを掲載していません。**
+Kit 0.4では6N検索・順位付け・本文読み出しに加え、新規専用DBへの登録機能を実装しました。CLIとMCPで、架空データの登録・読み戻し・不正条件の拒否を隔離試験で確認済みです。既存Vault 0.5と同梱デモDBは本キットでは読み出し専用です。自動移行・同期・上書き・削除はできません。
 
 記録はAIの学習済み重みとは別に保存します。6Nは三値比較、語の近さ、記録日を利用して関連情報の候補を探す仕組みで、真偽を決めるものではありません。利用者が明示した内容を記録する運用を目指しており、個人のDB・記録・認証情報は配布しません。
 
